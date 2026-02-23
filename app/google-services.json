@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935365935145",
+    "project_id": "billsplitter-604b1",
+    "storage_bucket": "billsplitter-604b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935365935145:android:f2dd6d652f4fe31d249c38",
+        "android_client_info": {
+          "package_name": "com.example.billspiliter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtJB5JnWnxg6cjfWRhlUDvEre44wKx6PI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
